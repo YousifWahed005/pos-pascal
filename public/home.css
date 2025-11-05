@@ -1,0 +1,529 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* الهيدر */
+.header {
+  background: #13609E;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header .search input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.header .user {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* البنية الرئيسية */
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+/* السايدبار */
+.sidebar {
+  background: #1D81D3;
+  color: #fff;
+  width: 200px;
+  min-height: calc(100vh - 50px);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.sidebar a {
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #71B4EB;
+}
+
+/* المحتوى */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* الفئات */
+.categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.category {
+  padding: 8px 16px;
+  border: 1px solid #1D81D3;
+  background: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category:hover {
+  background: #1D81D3;
+  color: #fff;
+}
+
+.category.active {
+  background: #1D81D3;
+  color: #fff;
+}
+
+/* المنتجات */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* الهيدر */
+.header {
+  background: #13609E;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header .search input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.header .user {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* البنية الرئيسية */
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+/* السايدبار */
+.sidebar {
+  background: #1D81D3;
+  color: #fff;
+  width: 200px;
+  min-height: calc(100vh - 50px);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.sidebar a {
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #71B4EB;
+}
+
+/* المحتوى */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* الفئات */
+.categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.category {
+  padding: 8px 16px;
+  border: 1px solid #1D81D3;
+  background: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category:hover {
+  background: #1D81D3;
+  color: #fff;
+}
+
+.category.active {
+  background: #1D81D3;
+  color: #fff;
+}
+
+/* المنتجات */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;   /* أوسع */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+  cursor: pointer; /* بوينتر عند الهوفر */
+}
+
+.card:hover {
+  transform: scale(1.03); /* حركة تكبير */
+}
+
+.card .img {
+  width: 100%;
+  height: 120px; /* أكبر شوية */
+  background: #e9ecef;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden; /* عشان الصورة ماتطلعش برا */
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* أزرار الكارت */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.card-actions .add-to-cart {
+  background: #1D81D3;
+  color: #fff;
+}
+
+.card-actions .add-to-cart:hover {
+  background: #71B4EB;
+}
+
+.card-actions .delete-product {
+  background: #dc3545;
+  color: #fff;
+}
+
+.card-actions .delete-product:hover {
+  background: #ff6b6b;
+}
+
+/* الكارت (السلة) */
+.cart {
+  width: 280px;
+  background: #f1f1f1;
+  padding: 20px;
+  border-left: 2px solid #ddd;
+}
+
+.cart h3 {
+  margin-bottom: 15px;
+}
+
+.cart-items {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  min-height: 200px;
+  margin-bottom: 15px;
+}
+
+.checkout {
+  width: 100%;
+  padding: 10px;
+  background: #1D81D3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.checkout:hover {
+  background: #71B4EB;
+}
+
+/* مودال */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  position: relative;
+  background: #fff;
+  padding: 25px;
+  text-align: center;
+  margin-top: 20px;  /* مسافة إضافية تحت زر الإغلاق */
+  border-radius: 12px;
+  width: 420px;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+.modal-content label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.modal-content input, .modal-content select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-content button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #1D81D3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #71B4EB;
+}
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  cursor: pointer;
+  color: #333;
+  transition: 0.3s;
+}
+
+.close:hover {
+  color: #dc3545; /* أحمر عند المرور */
+  transform: scale(1.2); /* تكبير بسيط */
+}
+
+.button {
+    padding: 6px 12px;
+    background: #1D81D3;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  fill: #13609E;   /* نفس لون الهيدر */
+  vertical-align: middle;
+  margin-left: 6px;
+}
+.add-product-card {
+  border: 2px dashed #1D81D3; /* إطار متقطع */
+  background: #f8fbff;        /* خلفية فاتحة */
+  color: #1D81D3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.add-product-card .add-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.add-product-card:hover {
+  background: #1D81D3;
+  color: #fff;
+  transform: scale(1.05); /* تكبير بسيط */
+}
+
+.add-product-card:hover .add-icon {
+  color: #fff;
+}
+.sidebar a.active {
+  background: #fff;
+  color: #1D81D3;
+  font-weight: bold;
+  border-left: 4px solid #1D81D3; /* خط جانبي */
+}
+/* ===== Header (نفس شكل التقارير) ===== */
+.header{
+  height:60px;
+  background:#13609E;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:0 16px;
+}
+.logo{ font-weight:700; display:flex; align-items:center; gap:8px; }
+.search{ flex:1; display:flex; justify-content:center; }
+.search input{
+  width:min(520px, 90%);
+  height:36px;
+  border:none;
+  border-radius:8px;
+  padding:0 12px;
+}
+.user{ min-width:120px; text-align:end; }
+
+/* ===== Sidebar (نفس ألوان التقارير) ===== */
+.sidebar{
+  background:#0f4f82;
+  color:#fff;
+  width:240px;                 /* عرض أكبر شوية زي التقارير */
+  min-height:calc(100vh - 60px);
+  padding:12px 8px;
+  display:flex;
+  flex-direction:column;
+  overflow-y:auto;
+}
+.sidebar a{
+  display:flex; align-items:center; gap:10px;
+  color:#dfeeff; text-decoration:none;
+  padding:10px 12px; border-radius:8px;
+  transition:background-color .2s, color .2s;
+}
+.sidebar a:hover,
+.sidebar a.active{
+  background:#0a3b62; color:#fff;
+}
+/* لو كان عندك ستايل قديم للأكتيف فيه border-left — شيله */
+.sidebar a.active{ border-left:0 !important; }
+
+/* ===== Layout (مهم جداً يفضل Flex في الهوم) ===== */
+.layout{ display:flex !important; }   /* اجبارًا على Flex لو grid مأثرة من مكان تاني */
+.content{ flex:1; padding:18px; }     /* يخلي المحتوى ياخد المساحة الباقية */
+
+/* اختياري: تحسين شكل الكروت/الجداول زي التقارير */
+.table-wrapper, .card{
+  box-shadow:0 2px 8px rgba(0,0,0,0.06);
+  border-radius:12px;
+}
+.low-stock {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #f0ad4e;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.out-stock {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #d9534f;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المخزن</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><i class="bi bi-box-seam"></i> المخزن</div>
+    <div class="user" id="userInfo"><i class="bi bi-person-circle"></i> مرحباً</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="home.html" class="bi bi-box-seam"><i class="bi bi-house-door"></i> الرئيسية</a>
+      <a href="reports.html"><i class="bi bi-box-seam"></i> الجرد</a>
+      <a href="invoices.html"><i class="bi bi-receipt"></i> الفواتير</a>
+      <a href="stock.html"><i class="active"></i> المخزن</a>
+      <a href="login.html" id="logoutBtn"><i class="bi bi-box-arrow-right"></i> تسجيل الخروج</a>
+      <a href="updates.html" id="logoutBtn"><i class="bi bi-box-arrow-right"></i> اخر التحديثات</a>
+    </aside>
+
+    <main class="content">
+      <h2>قائمة المخزون</h2>
+
+      <div class="products" id="stockContainer">
+        <p>جارٍ تحميل البيانات...</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="stock.js"></script>
+</body>
+</html>

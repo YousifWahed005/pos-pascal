@@ -1,0 +1,20 @@
+{
+  "name": "pos-web",
+  "version": "1.0.0",
+  "description": "POS System with SQLite and Express",
+  "main": "server.js",                 
+  "bin": "server.js",                 
+  "scripts": {
+    "start": "node server.js"         
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
